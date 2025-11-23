@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/myqr.iml" filepath="$PROJECT_DIR$/.idea/myqr.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/myqr2.iml" filepath="$PROJECT_DIR$/.idea/myqr2.iml" />
     </modules>
   </component>
 </project>
